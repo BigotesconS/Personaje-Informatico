@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Linus Torvalds</title>
+<meta charset="utf-8">
+<link rel="stylesheet" href="css/flexbox.css">
+<link rel="stylesheet" href="css/estilo.css">
+<link rel="shortcut icon" href="img/favicon.png" type="image/x-icon">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="shortcut icon" href="/favicon/favicon.ico" type="image/x-icon">
+<script type="text/javascript">
+    function muestra(capa) {
+        var capas = document.getElementsByTagName("div")
+        for(var i=0; i<capas.length; i++) {
+        if(capas[i].className == "articulo visible")
+        capas[i].className = "articulo oculto";
+        }
+        var elemento = document.getElementById(capa);
+        elemento.className = "articulo visible";
+        }
+</script>
+</head>
+
+<body>
+<div class="container"> 
+    <header class="row">
+        <div class="col-xs-12 ">
+            <div class="header">
+                    <img src="img/torvalds.png" alt="Linus Torvalds" height="80" class="circulo-contenedor">
+                    <h2>Linus Torvalds</h2>
+            </div>
+        </div>
+    </header>
+
+    <section class="row">
+       <div class="col-xs-12 col-md-4">
+                <nav>
+                    <div class="nav">
+                        <ul>
+                            <li><a href="#" onclick="muestra('arti1')">Datos personales</a></li>
+                            <li><a href="#" onclick="muestra('arti2')">¿Sabías que?</a></li>
+                        </ul>
+                    </div>
+                </nav>
+       </div>         
+        
+       <div class="col-xs-12 col-md-8">
+            <article>
+                <div id="arti1" class="Articulo oculto">
+                    <h1>Datos personales</h1>
+                    <p>
+                        <strong>Fecha de nacimiento:</strong> 28/12/1969 <br>
+                        <strong>Lugar de Nacimiento:</strong> Helsinki, Finlandia <br>
+                        <strong>Nombre y apellidos:</strong> Linus Torvalds Benedict <br>
+                        <strong>Residencia actual:</strong> Portland, EE.UU <br>
+                        <strong>Padres:</strong> Nils y Anna Torvalds <br>
+                        <strong>Cónyuge:</strong> Tove Torvalds<br>
+                        <strong>Nº de hijos:</strong> 3<br>
+                        <strong>Fuente:</strong><a href="https://es.wikipedia.org/wiki/Linus_Torvalds" class="enlace"> Wikipedia</a>
+                    </p>
+                </div>
+            </article>
+
+            <article>
+                <div id="arti2" class="Articulo oculto">
+                    <h1>Curiosidades</h1> 
+                    <p>
+                        Linus Torvalds empezó a programar desde los 11 años con un ordenador que era de su abuelo, aquí aprendió el lenguaje ensamblador
+                    </p>  
+                    <p>
+                        Le encanta bucear, de hecho el software <i>Subsurface</i> lo creó para planificar y registrar sus inmersiones ya que no le gustaba ninguno de 
+                        los programas que existian en el mercado.
+                    </p>
+                    <p>
+                        A pesar de que su trabajo mueve parte de la economía mundial, Linus, no es multimillonario como pueden serlo personas como Bill Gates, Elon Musk o Mark Zuckerberg. Vive de forma 
+                        humilde en su casa con su mujer y sus tres niños
+                    </p>
+                </div>
+            </article>
+        </div>
+    </section>
+    
+
+    <hr>
+        <div class="centrado lista">
+        <h1 >Proyectos</h1>
+            <ul>
+                <li> <a href="#kernel">Kernel de linux</a></li>
+                <li><a href="#tux">TUX</a></li>
+                <li><a href="#git">Git</a></li>
+                <li><a href="#sub">Subsurface</a></li>
+            </ul>
+        </div>
+    <section id="row">
+    <h2 class="centrado" id="kernel">El Proyecto Principal: Kernel Linux</h2>
+    <hr>
+            <div class="row">
+                <div class="col-md-3 centrar-img">
+                    <img src="img/linux.png" alt="Logo de Linux" height="150" > 
+                </div>
+                <div class="col-md-9">
+                    <h2 class="centrado">Kernel de Linux (1991)</h2>
+                    <p>
+                        Es la mayor "obra maestra" creada por Linus Torvalds, y como tal en la historia, ya que no solo fue un sistema operativo, sino que creó el kernel, esto 
+                        supuso el inicio de algo que cambió la historia, ya que lo usan los propios sistemas operativos como Windows mediante WSL o es la propia base de android. <br>
+                        Es tan importante porque corre la mayoría de los servidores de internet, en la <abbr title="National Aeronautics and Space Administration">NASA</abbr> 
+                    </p>
+                </div>
+            </div>
+<hr>
+            <div class="row">
+                <div class="col-md-3 centrar-img">
+                    <img src="img/Tux.png" alt="Logo de Linux Tux" height="150" class="centrar-img">
+                </div>
+                <div class="col-md-9">
+                    <h2 class="centrado" id="tux">TUX</h2>
+                    <p><strong>Tux</strong>, la mascota oficial de su proyecto Linux.</p>
+                    <p><strong>¿Por qué un pingüino?</strong> A Torvalds le fascina los pingüinos tras que de pequeño en un zoológico le mordiera uno. También quería que la mascota de 
+                        su sistema operativo fuera simpática en lugar de un logo algo más formal.
+                    </p>
+                </div>
+            </div>
+<hr>
+            <div class="row">
+                <div class="col-md-3 centrar-img">
+                    <img src="img/git.png" alt="Logo de Git" height="150" class="centrar-img">
+                </div>
+                <div class="col-md-9">
+                    <h2 class="centrado" id="git">Git (2005)</h2>
+                    <p>
+                        GIT cambió la forma de trabajar en las grandes empresas, ya que antes de que existiera GIT, colaborar en un código con varias personas era muy engorroso.
+                        GIT permitió que los programadores trabajen desde diferentes partes del mundo en un mismo proyecto al mismo tiempo sin que se pisen uno a otro.
+                    </p>
+                </div>
+            </div>
+<hr>
+            <div class="row">
+                <div class="col-md-3 centrar-img">
+                    <img src="img/Subsurface.png" alt="Logo de Subsurface" height="150" class="centrar-img">
+                </div>
+                <div class="col-md-9">
+                    <h2 class="centrado" id="sub">Subsurface (2011)</h2>
+                    <p>
+                            Este es el proyecto más personal que tiene Torvalds, como hemos dicho antes, es un gran apasionado al buceo, y como no le gustaba las aplicaciones del 
+                            mercado que habían disponibles, decidio crear el la suya propia. Registra datos de profundidad, tiempo bajo el agua, mezcla de gases y perfiles de 
+                            descompresión de los ordenadores de buceo, aunque él lo inició ahora es un proyecto comunitario.
+                    </p>
+                </div>
+            </div>
+
+
+            <div>
+                
+            </div>
+    </section>
+
+<div class="row">
+    <div class="centrado col-md-4 col-xs-12">
+    <table>
+                <tr>
+                    <th class="titulo">Proyecto</th>
+                    <th class="titulo">Fecha de creación</th>
+                </tr>
+
+                <tr>
+                    <td class="fila1">Kernel de linux <br></td>
+                    <td class="fila2">1991</td>
+                </tr>
+                <tr>
+                    <td class="fila1">Git</td>
+                    <td class="fila2">2005</td>
+                </tr>
+                <tr>
+                    <td class="fila1">Subsurface</td>
+                    <td class="fila2">2011</td>                
+                </tr>
+        </table>
+    </div>
+
+    <div class="centrado col-md-8 col-xs-12">
+        
+        <form>
+            <fieldset>
+                <legend>Mini formulario sobre torvalds:</legend>
+                <label for="fname">Nombre:</label><br>
+                <input type="text" id="fname" name="fname" placeholder="Nombre"><br>
+                <label for="lname">Apellido:</label><br>
+                <input type="text" id="lname" name="lname" placeholder="Apellido"><br><br>
+
+           
+
+
+                ¿Cual ha sido el proyecto que más te ha gustado de Linus Torvalds?
+                <input list="proyectos">
+                <datalist id="proyectos">
+                    <option value="Kernel de linux">
+                    <option value="Git">
+                    <option value="Subsurface">
+                </datalist>
+                
+                <br>
+
+                ¿Cual ha sido la curiosidad más interesante?
+                <select id="curi" name="curi">
+                <option value="programar">Empezó a programar con 11 años</option>
+                <option value="buceo">Le apasiona el buceo</option>
+                <option value="humilde">A pesar de todo el dinero que puede tener, prefiere una vida humilde</option>
+                </select>
+
+
+
+
+                <p><input type="submit" value="Enviar formulario"></p>
+                 </fieldset>
+            </form>
+    </div>
+</div>
+
+    <footer class="row">
+        <div class="col-xs-12">
+            <div class="footer">
+                <p>&copy; Samuel Rivas Fernández - IES Bezmiliana</p>
+            </div>
+        </div>
+    </footer>
+</div>
+</body>
+</html>

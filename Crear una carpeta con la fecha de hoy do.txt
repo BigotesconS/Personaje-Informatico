@@ -1,0 +1,37 @@
+Crear una carpeta con la fecha de hoy donde estará el fichero principal que se llamará index.html, del Personaje de la Informática  que te haya tocado (con la ruleta digital), 
+el index.html debe contener como mínimo las siguientes etiquetas HTML:
+ - Cabeceras (h1, h2, etc)
+ - Línea de separación (hr)
+ - Párrafos
+ - Imágenes (mínimo una del personaje y otra del proyecto), incluir las imágenes en la carpeta creada para ellas.
+ - Listas (con orden "ol" y sin orden "ul")
+ - Enlaces (internos: en la misma página y externos: enlace a wikipedia o a dónde haya sacado la información)
+ - Tabla (si no sabes que incluir en la tabla, puedes aprovechar para incluir las imágenes)
+ - Formulario
+ - Incluid vuestro favicon
+ - CSS como mínimo, define propiedades de estilo a estos 4 selectores básicos:
+          Universal (*), Etiqueta, Identificación (#) y Clase (.)
+                 Incluir el css externo en la carpeta creada para los estilos.
+
+
+Uso del Framework Flexboxgrid, incluir su css en la carpeta creada para los estilos.
+Debéis cuidar la estructura de carpetas.
+Entregad el ejercicio incluyendo en la tarea el enlace a vuestro github, junto con una imagen de la página principal.
+
+
+
+
+La información que debe incluir la página es:
+
+     Datos personales: nombre completo, fecha de nacimiento, lugar de nacimiento, fecha y lugar de fallecimiento (en caso de que ya haya muerto), estudios realizados a 
+     nivel de carrera y si los terminó, foto del personaje.
+    
+     Proyecto: descripción del proyecto que le ha llevado a ser un personaje de la informática, fecha de creación, investigar si se sigue usando a día de hoy y foto del proyecto.
+                              
+                        
+
+
+
+
+
+     Curiosidades: indica algún dato curioso del personaje o del proyecto. Si no has encontrado nada que te haya llamado la atención para comentar, entonces no será necesario este apartado.
